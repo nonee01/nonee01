@@ -19,7 +19,7 @@
 - **Monitoring and alerting.** A service monitor for a production Linux estate, written against the JDK with no third-party dependency. Thirteen protocol-aware checks, an alert engine whose hard part is suppression rather than detection, and ownership resolved from the machine's own Linux groups. Runs as the local monitoring service for that estate: 71 MB resident, 35 OS threads, no swap.
 - **Security tooling and CTF.** A capture-the-flag platform with a Rust operations stack, per-player DNS accounting, and the ten challenges that run on it.
 - **Wire protocols by hand.** A PostgreSQL client that speaks the frontend/backend protocol directly, SCRAM-SHA-256 included, because taking a driver would have ended the no-dependency claim.
-- **Tools I actually use.** An offline client for my school's results portal that implements the evaluation règlement from the official text, with a CLI, an HTTP API, an Android app and a desktop widget over one store.
+- **Tools I actually use.** Graded practice for Java, Rust and Git, a journal and tracker shared by two laptops, and small automations that run without being asked.
 
 ---
 
@@ -55,7 +55,7 @@ from, and that part I am happy to put in writing:
 | **Competition security platform** | A capture-the-flag event: scoring, phase control, per-player DNS accounting, an AI-domain firewall, and the challenges themselves | Rust end to end, Ratatui terminal interfaces, an HTTP API, iptables |
 | **Auto-graded practice platforms** | Three of them, for Java, Rust and Git. Problem banks, hidden test suites, sandboxed repositories, progress that survives syncing between two machines | Java, Rust, Python, PostgreSQL, Git plumbing |
 | **A personal operating system** | Journal, notes, habit and health tracking, daily reports, state kept as text so two laptops can merge it by union instead of conflicting | Python, a text-as-database design, Syncthing, a device protocol ported by hand |
-| **School and study tooling** | An offline client for the results portal with the evaluation rules implemented from the official text, a grading helper, a timetable extractor, exam practice | Python, an HTTP API over a local store, Android, KDE Plasma |
+| **School and study tooling** | A grading helper, a timetable extractor, exam practice | Python |
 | **Simulation and modelling** | Orbital trajectories and line-of-sight occultation, market backtesting, animated explanations of mathematics | Python, matplotlib, Streamlit, Plotly, NumPy |
 | **Web products** | Client work and interactive pieces, including a recruitment stand and several small products | React, Next.js, Tailwind, Node |
 | **Spot weld AOI** | An ENSAM inspection station: it photographs each resistance spot weld, measures it and sorts the specimen into OK or NOK, each specimen traceable to its tensile test. A CNN ensemble judges, a YOLO model learns from the operator's corrections, an electro-thermal model predicts the nugget | Python, PyTorch, YOLO, PySide6, Rust, Arduino |
@@ -117,19 +117,16 @@ someone else's, the screenshots run on fabricated data and say so on the image.
   <img width="49%" src="media/ctf-platform.jpg" alt="Competition security platform: the admin terminal's monitor during an event, on fabricated data">
 </p>
 <p align="center">
-  <img width="49%" src="media/schoolapp-watcher.jpg" alt="schoolapp_watcher: the evaluation reglement applied article by article, on synthetic marks">
   <img width="49%" src="media/practice-platforms.jpg" alt="Auto-graded practice platforms: the topic list of the Java platform">
-</p>
-<p align="center">
   <img width="49%" src="media/spotweld-aoi.jpg" alt="Spot weld AOI: the station's window on an expelled weld, boxed, with the NOK verdict">
-  <img width="49%" src="media/brake-gear-motor.jpg" alt="Brake gear motor: render of the motor, the gearbox housing and its output shaft">
 </p>
 <p align="center">
+  <img width="49%" src="media/brake-gear-motor.jpg" alt="Brake gear motor: render of the motor, the gearbox housing and its output shaft">
   <img width="49%" src="media/pendule-simple-tour.gif" alt="Pendule simple: a tour of the live application's boards, from the spherical pendulum in 3D">
 </p>
 
 <p align="center">
-  <sub>Estate monitoring · Competition security platform · schoolapp_watcher · Practice platforms · Spot weld AOI · Brake gear motor · Pendule simple</sub>
+  <sub>Estate monitoring · Competition security platform · Practice platforms · Spot weld AOI · Brake gear motor · Pendule simple</sub>
 </p>
 
 ---
