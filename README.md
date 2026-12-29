@@ -36,7 +36,7 @@
   <a href="https://github.com/nonee01/mini-projet-vba-ensam"><img width="49%" src="https://raw.githubusercontent.com/nonee01/mini-projet-vba-ensam/main/media/plate.webp" alt="mini-projet-vba-ensam, student records in an Excel workbook"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/nonee01/arthemis"><img width="49%" src="https://raw.githubusercontent.com/nonee01/arthemis/main/docs/flyby.gif" alt="arthemis, a lunar flyby with the radio link dropping behind the Moon"></a>
+  <a href="https://github.com/nonee01/arthemis"><img width="49%" src="https://raw.githubusercontent.com/nonee01/arthemis/main/docs/plate.webp" alt="arthemis, a lunar flyby with the radio link dropping behind the Moon"></a>
   <a href="https://github.com/nonee01/ict-defect-dashboard"><img width="49%" src="https://raw.githubusercontent.com/nonee01/ict-defect-dashboard/master/docs/plate.webp" alt="ict-defect-dashboard, test defects on an electronics assembly line"></a>
 </p>
 <p align="center">
@@ -55,16 +55,7 @@
 Most of my code is private, because it was written for a company or holds my own data. These are its screens. Where the real data belongs to someone else, the data shown is invented.
 
 <p align="center">
-  <img width="49%" src="media/estate-monitoring.jpg" alt="Monitoring of a Linux estate in Java, every watched service with its state, on invented data">
-  <img width="49%" src="media/ctf-platform.jpg" alt="A security competition platform in Rust, seen from the admin terminal, on invented data">
-</p>
-<p align="center">
-  <img width="49%" src="media/practice-platforms.jpg" alt="Graded practice for Java, Rust and Git">
-  <img width="49%" src="media/spotweld-aoi.jpg" alt="The weld station's window on a rejected weld">
-</p>
-
-<p align="center">
-  <sub>Service monitoring for a Linux estate · A security competition platform · Graded practice for Java, Rust and Git · The weld station at work</sub>
+  <img src="media/private.webp" width="100%" alt="Four private projects. Service monitoring for a Linux estate, a security competition platform, graded practice for Java, and the weld station rejecting a weld.">
 </p>
 
 <br>
